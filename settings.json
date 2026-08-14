@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "solocloud.host",
-    "port": 25565,
+    "ip": "rajveer0303.aternos.me",
+    "port": 41185,
     "version": "1.20.1",
     "try-creative": false
   },
